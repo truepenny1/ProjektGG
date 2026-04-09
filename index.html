@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+    <meta charset="UTF-8">
+    <title>Portal o Grach</title>
+    <link rel="stylesheet" type="text/css" href="style.css">
+</head>
+<body id="body-bg">
+
+<div class="container">
+        <header class="header-sekcja">
+            <h1>🎮 Portal o Grach Komputerowych🎮</h1>
+            <p>Witaj gamerze w świecie cyfrowej rozrywki!</p>
+            <button class="przycisk" onclick="przelaczMotyw()">Zmień na Ciemny</button>
+        </header>
+    <div class="logowanie-box">
+         <h3>Zaloguj się</h3>
+        <input type="text" id="login-input" placeholder="Wpisz swoje imię...">
+        <button class="przycisk-loguj" onclick="zalogujMnie()">Zaloguj się</button>
+          <p id="wiadomosc-login"></p>
+    </div>
+    <div id="ciekawostka-kontener" class="ciekawostka"></div>
+    <div class="szukaj-sekcja">
+          <label>Wyszukaj grę:</label>
+        <input type="text" id="szukaj" placeholder="Wpisz nazwę..." oninput="filtrujGry()">
+    </div>
+    <div id="lista-gier" class="siatka-gier"></div>
+</div>
+
+    <script src="script.js"></script>
+</body>
+</html>

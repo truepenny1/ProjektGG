@@ -1,0 +1,101 @@
+/* Podstawowe ustawienia */
+body {
+    font-family: 'Segoe UI', Arial, sans-serif;
+    margin: 0;
+    padding: 20px;
+    transition: background-color 0.4s, color 0.4s;
+    background-color: #f4f4f4;
+}
+
+.container {
+    max-width: 1000px;
+    margin: 0 auto;
+    background-color: white;
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0px 0px 15px rgba(0,0,0,0.1);
+}
+
+.header-sekcja {
+    text-align: center;
+    border-bottom: 2px solid #eee;
+    padding-bottom: 20px;
+}
+
+.siatka-gier {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+    justify-content: center;
+    margin-top: 20px;
+}
+
+.karta-gry {
+    border-radius: 10px;
+    width: calc(33.33% - 20px); 
+    box-sizing: border-box;
+    position: relative;
+    min-height: 220px;
+    overflow: hidden;
+    background-size: cover;
+    background-position: center;
+    cursor: pointer;
+    transition: transform 0.3s ease;
+    border: 1px solid #ccc;
+}
+
+.karta-gry:hover {
+    transform: translateY(-5px);
+}
+
+.karta-gry::before {
+    content: "";
+    position: absolute;
+    top: 0; left: 0; width: 100%; height: 100%;
+    background-color: rgba(0, 0, 0, 0.8);
+    z-index: 1;
+    opacity: 0;
+    transition: opacity 0.4s ease;
+}
+
+.karta-gry h4, .karta-gry p {
+    position: relative;
+    z-index: 2;
+    opacity: 0;
+    transform: translateY(20px);
+    transition: opacity 0.4s ease, transform 0.4s ease;
+    padding: 0 15px;
+    text-shadow: 2px 2px 4px black;
+    color: white !important;
+}
+
+.karta-gry h4 { margin-top: 30px; font-size: 1.4em; }
+
+.karta-gry:hover::before { opacity: 1; }
+.karta-gry:hover h4, .karta-gry:hover p {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+.kafelek-theforest { background-image: url('forest.png'); }
+.kafelek-rdr2 { background-image: url('rdr2.png'); }
+.kafelek-elden { background-image: url('elden.png'); }
+.kafelek-lol { background-image: url('lol.png'); }
+.kafelek-roblox { background-image: url('roblox.png'); }
+.kafelek-valorant { background-image: url('valo.png'); }
+
+.kafelek-theforest h4 { color: #e6df2e !important; }
+.kafelek-rdr2 h4 { color: #ff4c4c !important; }
+.kafelek-elden h4 { color: #bfa55a !important; }
+.kafelek-lol h4 { color: #a3e3f8 !important; }
+.kafelek-roblox h4 { color: #ffffff !important; }
+.kafelek-valorant h4 { color: #ff4c4c !important; }
+
+body.dark-mode { background-color: #121212; color: white; }
+body.dark-mode .container { background-color: #1e1e1e; }
+body.dark-mode .logowanie-box { background-color: #2d2d2d; border-color: #444; }
+
+.logowanie-box { margin: 20px 0; padding: 15px; border: 1px solid #ddd; border-radius: 8px; text-align: center; }
+.ciekawostka { background-color: #e7f3ff; padding: 15px; border-left: 5px solid #2196F3; margin: 20px 0; font-style: italic; color: #333; }
+.przycisk, .przycisk-loguj { padding: 10px 20px; cursor: pointer; background-color: #333; color: white; border: none; border-radius: 5px; font-weight: bold; }
+input { width: 100%; padding: 10px; box-sizing: border-box; margin-top: 5px; }
